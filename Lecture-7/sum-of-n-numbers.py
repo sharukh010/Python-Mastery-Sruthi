@@ -13,7 +13,7 @@ sum = 0
 # num > 10 stop 
 # opposite will be the loop running condition num <= n 
 while num <= n: 
-    sum += num 
+    sum += num # sum = sum + num 
     num += 1 # moving to next number 
 
 print("Sum:",sum)
