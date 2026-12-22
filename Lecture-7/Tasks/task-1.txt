@@ -1,0 +1,7 @@
+Write a program where you are going to take mixed string from the user 
+sample input: 
+h1e2l3l4o5 
+
+sample output: 
+text: hello 
+numbers: 12345
