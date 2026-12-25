@@ -44,3 +44,29 @@ Enter your choice: 2
 sample output: 
 Display all books: 
 =================================
+
+
+version-2: 
+create three lists 
+1. books - store titles of the books 
+2. ids - ids of the book 
+3. availability - True-> available / False-> borrowed 
+
+1. Add a book: 
+you need take title as input from the user 
+- auto generate the book id using next_id 
+- by default the availability of a new book should be True 
+- add the user input title to the books list 
+
+2. Display all books: 
+- run a look over ids,books,availability and print their details 
+- after every book detail draw a line with single border 
+ex: 
+ID: 1 
+Title: Harry Potter 
+Availability: True 
+-----------------------
+ID: 2 
+Title: Harry Potter: The chamber of secrets
+Availability: True 
+-----------------------
