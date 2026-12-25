@@ -1,0 +1,46 @@
+Version: 1 
+Write a program for Library management system 
+with the following options 
+Options: 
+1. Add a book 
+2. Display all books 
+3. Display available books 
+4. Display borrowed books 
+5. Display single book 
+6. Borrow a book 
+7. Return a book 
+8. Exit 
+
+write a program which prints this menu and takes user choice and print the operation they are going perform 
+
+sample input: 
+Options: 
+1. Add a book 
+2. Display all books 
+3. Display available books 
+4. Display borrowed books 
+5. Display single book 
+6. Borrow a book 
+7. Return a book 
+8. Exit 
+Enter your choice: 1 
+
+sample output: 
+Adding a Book: 
+=================================
+
+sample input: 
+Options: 
+1. Add a book 
+2. Display all books 
+3. Display available books 
+4. Display borrowed books 
+5. Display single book 
+6. Borrow a book 
+7. Return a book 
+8. Exit 
+Enter your choice: 2 
+
+sample output: 
+Display all books: 
+=================================
