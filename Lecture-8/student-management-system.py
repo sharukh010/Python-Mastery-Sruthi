@@ -5,10 +5,10 @@ MENU = """options:
 3. Display all the students
 4. Display single student 
 5. Exit"""
-ids = [] 
-names = [] 
-marks = [] 
-next_id = 1 # next student id 
+ids = [1,2,3,4] 
+names = ["Alex","Bob","Charlie","David"] 
+marks = [78,None,99,None] 
+next_id = 5 # next student id 
 while True: 
     print(MENU)
     choice = int(input("Enter your choice: "))
@@ -27,7 +27,19 @@ while True:
             print("Adding Marks: ")
             # take the student id find the student 
             # if student is available then ask for marks 
-            # or else print student not found 
+            # or else print student not found
+            student_id = int(input("ID: ")) 
+            if student_id in ids: 
+                index = ids.index(student_id)
+                mark = int(input("Enter Marks: "))
+                # 0 - 100 
+                if mark >=0 and mark <= 100: 
+                    marks[index] = mark 
+                else: 
+                    print("Marks should be between (1-100)")
+            else: 
+                print("Student Not found..")
+            
         case 3: 
             print("Displaying all the students: ")
             # you will run a loop over ids,names,marks lists 
@@ -42,6 +54,16 @@ while True:
             # you will ask for id 
             # if the student is there show his details 
             # if no print student not found 
+            student_id = int(input("ID: "))
+            if student_id in ids: 
+                index = ids.index(student_id)
+                print("-"*30)
+                print(f"ID: {student_id}")
+                print(f"Name: {names[index]}")
+                print(f"Marks: {marks[index]}")
+                print("-"*30)
+            else: 
+                print("Student not found..")
         case 5: 
             print("Exiting...")
             break 
