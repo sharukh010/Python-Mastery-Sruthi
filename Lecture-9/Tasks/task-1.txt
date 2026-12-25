@@ -70,3 +70,30 @@ ID: 2
 Title: Harry Potter: The chamber of secrets
 Availability: True 
 -----------------------
+
+version-3: 
+Implement the following 
+
+Display single book: 
+- take book id as input from the user 
+- if its is in your ids print its id,name,availability 
+- if it is not available print "Book Not found" 
+ex: 
+ID: 1 
+Title: Harry Potter 
+Availability: True 
+---------------------------
+
+Borrow a book: 
+- take a book id as input from the user 
+- if it is in your ids update its availability to False 
+- if not available print  "Book not found" 
+ex: 
+Book with ID: 1 is borrowed..
+
+Return a book: 
+- take a book id as input from the user 
+- if it is in your ids update its availability to True
+- if not available print  "Book not found" 
+ex: 
+Book with ID: 1 is returned..
