@@ -84,9 +84,13 @@ Title: Harry Potter
 Availability: True 
 ---------------------------
 
+
+version-4: 
 Borrow a book: 
 - take a book id as input from the user 
 - if it is in your ids update its availability to False 
+- check if the book is available if yes then proceed with updating its availability to False 
+- if it is not available print book is not available
 - if not available print  "Book not found" 
 ex: 
 Book with ID: 1 is borrowed..
