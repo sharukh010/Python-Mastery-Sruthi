@@ -7,7 +7,16 @@ numbers = [
 rows = len(numbers)
 cols = len(numbers[0])
 
-print(f"Rows: {rows}")
-print(f"Cols: {cols}")
+# print(f"Rows: {rows}")
+# print(f"Cols: {cols}")
 
-print(numbers[1][2])
+# print(numbers[1][2])
+
+# using for loop to iterate over 2d list without index 
+for row in numbers: # pick the rows 
+    for col in row: 
+        print(col,end=" ")
+    print() # move to next line 
+
+# Task: create a 2d list of names and print them in row col format using for loop 
+    
