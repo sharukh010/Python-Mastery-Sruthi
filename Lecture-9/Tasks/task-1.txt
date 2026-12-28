@@ -2,14 +2,14 @@ Version: 1
 Write a program for Library management system 
 with the following options 
 Options: 
-1. Add a book 
-2. Display all books 
+1. Add a book -> done 
+2. Display all books -> done 
 3. Display available books 
 4. Display borrowed books 
-5. Display single book 
-6. Borrow a book 
-7. Return a book 
-8. Exit 
+5. Display single book -> done 
+6. Borrow a book -> done 
+7. Return a book -> done 
+8. Exit -> done 
 
 write a program which prints this menu and takes user choice and print the operation they are going perform 
 
@@ -101,3 +101,13 @@ Return a book:
 - if not available print  "Book not found" 
 ex: 
 Book with ID: 1 is returned..
+
+version-5: 
+
+display borrowed books: 
+- you will go over all the books just like how your doing it in displaying all the books 
+- you will only print the book(id,title) if avail == False 
+
+display available books: 
+- you will go over all the books just like displaying all the books 
+- you will only print the book details if avail == True 
