@@ -69,4 +69,9 @@ while True:
             break 
         case _: 
             print("Invalid choice! Try again...")
-    print("="*30)
+    feedback = input("Do you want to continue?[y/n]: ")
+    if feedback == "y": 
+        print("="*30)
+        continue 
+    else: 
+        break 
