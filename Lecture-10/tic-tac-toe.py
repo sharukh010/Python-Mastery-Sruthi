@@ -35,7 +35,25 @@ while True:
             board[row][col] = player 
             count += 1 
             # i need to check if the current  player is winner or not 
-            turn = not turn
+            # checking in diagonal (left to right)
+            if board[0][0] == board[1][1] == board[2][2] == player: 
+                is_winner = True 
+                continue 
+            elif board[0][2] == board[1][1] == board[2][0] == player: 
+                is_winner = True 
+                continue # skipping remaining checks 
+            # check for rows 
+            for row in range(3): 
+                if board[row][0] == board[row][1] == board[row][2] == player: 
+                    is_winner = True 
+                    break 
+            # check for cols 
+            for col in range(3): 
+                if board[0][col] == board[1][col] == board[2][col] == player: 
+                    is_winner = True 
+                    break 
+            if not is_winner:# only change the turn when you have dont have winner 
+                turn = not turn
         else: 
             print("It is already occupied..")
     else: 
