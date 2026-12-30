@@ -1,0 +1,23 @@
+create the following dictionary to store the below data 
+1. Food 
+2. Place 
+3. Person 
+
+1. Food 
+- name 
+- type : (hot/sweet)
+- rating 
+- price 
+
+2. Place 
+- name 
+- location 
+- popularity: (out of 5)
+- synopsis: single line description of the place 
+
+3. Person 
+- name 
+- age : int 
+- height : float 
+- dob: str (dd-mm-yyyy)
+- gender: str 
